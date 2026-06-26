@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>
+      Save Our Wildlife
+      <span>Protect &bull; Preserve &bull; Restore</span>
+    </h1>
+  </header>
+
+  <main>
+
+    <!-- Video -->
+    <div class="video-wrapper" id="videoWrapper" role="region" aria-label="Wildlife video player">
+      <video
+        id="wildlifeVideo"
+        controls
+        preload="metadata"
+        aria-label="Wildlife conservation video"
+      >
+        <source src="wildlife.mp4" type="video/mp4" />
+        <p>Your browser does not support HTML5 video.
+           <a href="wildlife.mp4">Download the video</a> instead.
+        </p>
+      </video>
+    </div>
+
+    <!-- Description -->
+    <p class="description">
+        Over <strong>44,000 species</strong> are currently threatened with extinction,
+        including African elephants, Amur leopards, and hawksbill sea turtles.
+        Habitat loss, poaching, and climate change are pushing them toward silence.
+        <strong>Your support funds anti-poaching patrols, habitat restoration, and
+        community wildlife programs</strong> that are already making a measurable difference.
+        Act now, before the only place they exist is in photographs.
+    </p>
+
+    <!-- Toggle button -->
+    <button
+      class="toggle-btn"
+      id="toggleBtn"
+      aria-controls="videoWrapper"
+      aria-pressed="false"
+      onclick="toggleVideo()"
+    >
+      Hide Video
+    </button>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Save Our Wildlife Foundation. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

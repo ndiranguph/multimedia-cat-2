@@ -1,0 +1,143 @@
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #0d1f0f;
+  color: #e8f5e9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 700;
+  color: #a8d5a2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.45em;
+  color: #6daf65;
+  letter-spacing: 0.25em;
+  font-weight: 400;
+  margin-top: 0.4rem;
+}
+
+/* Main container */
+main {
+  width: 100%;
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Video wrapper */
+.video-wrapper {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #2e5e28;
+  background: #000;
+  transition: opacity 0.4s ease;
+}
+
+.video-wrapper.hidden {
+  display: none;
+}
+
+video {
+  width: 100%;
+  display: block;
+  max-height: 480px;
+  object-fit: cover;
+}
+
+/* Description */
+.description {
+  max-width: 680px;
+  text-align: center;
+  font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+  line-height: 1.8;
+  color: #c8e6c9;
+}
+
+.description strong {
+  color: #a8d5a2;
+}
+
+/* Button */
+.toggle-btn {
+  margin-top: 0.5rem;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0d1f0f;
+  background-color: #6daf65;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.15s, box-shadow 0.25s;
+}
+
+.toggle-btn:hover {
+  background-color: #a8d5a2;
+  box-shadow: 0 4px 20px rgba(109, 175, 101, 0.45);
+}
+
+.toggle-btn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.toggle-btn:active {
+  transform: scale(0.97);
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: #4a7a44;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  body {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .toggle-btn {
+    width: 100%;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .video-wrapper,
+  .toggle-btn {
+    transition: none;
+  }
+}
